@@ -64,18 +64,24 @@ Terminals don't store data locally. Every tap is sent to the Raspberry Pi server
 ## Repo structure
 
 ```
-/firmware        - ESP32 terminal code
-/server           - Raspberry Pi server code
-/hardware         - PCB design files, schematics
-/enclosures       - 3D print files (STL/STEP)
-/docs             - Additional documentation, diagrams
+hopefully all folders are self explaining. but still
 ```
 
-*(Update this section to match your actual repo layout before publishing.)*
 
 ## Setup
 
-*(Add build/flash instructions for the terminal firmware and Pi server setup here — this is the part other builders will need most.)*
+*this was all written in arduino ide hence the bit confusing file strcuture*
+1. download the whole repo
+2. place all of the folders into a folder (it should be the same name with the main .ino file)
+3. open up the new folder with arduino ide
+4. Flash and upload this into your esp32 ide
+
+## components used for this particular build:
+1. Esp32 (i used the dev board build)
+2. a rfid module
+3. a buzzer
+4. rotary encoder
+5. lcd module (16*4)
 
 ## License
 
